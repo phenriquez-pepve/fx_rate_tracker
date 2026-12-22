@@ -1388,3 +1388,5 @@ Date,RateType,ExchangeRate,Source,LoadTimestampUTC,OfficialCarriedForward,Parall
 2026-12-20,Parallel FX,1094.664808,DolarAPI Paralelo,2026-12-20T14:52:51.999981+00:00,,False
 2026-12-21,Official FX,947.4028,DolarAPI Oficial,2026-12-21T18:05:42.231457+00:00,False,
 2026-12-21,Parallel FX,1084.591727,DolarAPI Paralelo,2026-12-21T18:14:06.015698+00:00,,False
+2026-12-22,Official FX,948.4638,DolarAPI Oficial,2026-12-22T16:02:31.737175+00:00,False,
+2026-12-22,Parallel FX,1081.151646,DolarAPI Paralelo,2026-12-22T16:12:21.034036+00:00,,False
