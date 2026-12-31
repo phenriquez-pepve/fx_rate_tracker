@@ -1088,3 +1088,4 @@ Date,RateType,ExchangeRate,Source,LoadTimestampUTC
 2026-12-27,Official FX,948.9664,DolarAPI Oficial (carried forward),2026-12-27T15:31:20.503062+00:00
 2026-12-28,Official FX,949.2226,DolarAPI Oficial,2026-12-28T19:19:06.762189+00:00
 2026-12-29,Official FX,950.0484,DolarAPI Oficial,2026-12-29T16:42:29.956837+00:00
+2026-12-31,Official FX,950.0484,DolarAPI Oficial (carried forward),2026-12-31T16:38:11.133500+00:00
